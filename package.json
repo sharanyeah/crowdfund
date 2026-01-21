@@ -1,0 +1,12 @@
+{
+  "name": "crowdfundx-registry",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Institutional Growth Registry - Process-First Crowdfunding",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
